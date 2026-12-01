@@ -1,6 +1,30 @@
 [
   {
     "jur": "federal",
+    "titulo": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE. Confira!",
+    "resumo": "",
+    "fonte": "Comitê Gestor do IBS",
+    "link": "https://www.cgibs.gov.br/dere-recepcao-dos-eventos-transacionais-disponivel-no-ambiente-de-producao-restrita",
+    "data": "01/12/2026"
+  },
+  {
+    "jur": "federal",
+    "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
+    "resumo": "",
+    "fonte": "Notícias da Receita Federal",
+    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios",
+    "data": "01/12/2026"
+  },
+  {
+    "jur": "federal",
+    "titulo": "Cidadania Fiscal da Receita Federal participa de painel em evento do Grupo de Trabalho 66 (GT66) do Conselho Nacional de Política Fazendária (Confaz)",
+    "resumo": "",
+    "fonte": "Notícias da Receita Federal",
+    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/cidadania-fiscal-da-receita-federal-participa-de-painel-em-evento-do-grupo-de-trabalho-66-gt66-do-conselho-nacional-de-politica-fazendaria-confaz",
+    "data": "01/12/2026"
+  },
+  {
+    "jur": "federal",
     "titulo": "CGIBS participa do Congresso de Direito Tributário do CODECON/SP e discute impactos da Reforma Tributária no país",
     "resumo": "",
     "fonte": "Comitê Gestor do IBS",
