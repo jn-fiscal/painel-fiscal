@@ -1,6 +1,22 @@
 [
   {
     "jur": "federal",
+    "titulo": "Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção",
+    "resumo": "",
+    "fonte": "Notícias da Receita Federal",
+    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao",
+    "data": "12/12/2026"
+  },
+  {
+    "jur": "federal",
+    "titulo": "Liberadas novas APIs para Apuração de CBS",
+    "resumo": "",
+    "fonte": "Notícias da Receita Federal",
+    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs",
+    "data": "12/12/2026"
+  },
+  {
+    "jur": "federal",
     "titulo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
     "resumo": "",
     "fonte": "Comitê Gestor do IBS",
