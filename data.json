@@ -1,6 +1,54 @@
 [
   {
     "jur": "federal",
+    "titulo": "Portaria 15 2026 CGIBS Comissao de Etica(.pdf 1,20 MBytes)",
+    "resumo": "",
+    "fonte": "CGIBS - Portarias",
+    "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22091120-portaria-15-2026-cgibs-comissao-de-etica.pdf",
+    "data": "22/12/2026"
+  },
+  {
+    "jur": "federal",
+    "titulo": "Ato Conjunto RFB CGIBS 23 (18 12) DOU (1)(.pdf 630,93 KBytes)",
+    "resumo": "",
+    "fonte": "CGIBS - Atos Conjuntos",
+    "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064510-ato-conjunto-rfb-cgibs-23-18-12-dou-1.pdf",
+    "data": "22/12/2026"
+  },
+  {
+    "jur": "federal",
+    "titulo": "Ato Conjunto RFB CGIBS 22 (18 12) DOU 1(.pdf 639,55 KBytes)",
+    "resumo": "",
+    "fonte": "CGIBS - Atos Conjuntos",
+    "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064509-ato-conjunto-rfb-cgibs-22-18-12-dou-1.pdf",
+    "data": "22/12/2026"
+  },
+  {
+    "jur": "federal",
+    "titulo": "Ato Conjunto RFB CGIBS 21 (18 12) DOU (1)(.pdf 649,77 KBytes)",
+    "resumo": "",
+    "fonte": "CGIBS - Atos Conjuntos",
+    "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-21-18-12-dou-1.pdf",
+    "data": "22/12/2026"
+  },
+  {
+    "jur": "federal",
+    "titulo": "Ato Conjunto RFB CGIBS 20 (18 12) DOU (1)(.pdf 637,88 KBytes)",
+    "resumo": "",
+    "fonte": "CGIBS - Atos Conjuntos",
+    "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-20-18-12-dou-1.pdf",
+    "data": "22/12/2026"
+  },
+  {
+    "jur": "federal",
+    "titulo": "Ato Conjunto RFB CGIBS 19 (18 12) DOU (1)(.pdf 641,23 KBytes)",
+    "resumo": "",
+    "fonte": "CGIBS - Atos Conjuntos",
+    "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064506-ato-conjunto-rfb-cgibs-19-18-12-dou-1.pdf",
+    "data": "22/12/2026"
+  },
+  {
+    "jur": "federal",
     "titulo": "Apresentar Manifestação Técnica de Conformidade sobre IBS e CBS na Receita Federal",
     "resumo": "",
     "fonte": "Notícias da Receita Federal",
