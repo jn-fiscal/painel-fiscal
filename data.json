@@ -1,6 +1,46 @@
 [
   {
     "jur": "federal",
+    "titulo": "Publicado Ato Conjunto RFB/CGIBS nº 29, de 29 de dezembro de 2026",
+    "resumo": "",
+    "fonte": "Portal Nacional do CT-e",
+    "link": "https://www.cte.fazenda.gov.br/portal/informe.aspx?informe=193",
+    "data": "30/12/2026"
+  },
+  {
+    "jur": "federal",
+    "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
+    "resumo": "",
+    "fonte": "Notícias da Receita Federal",
+    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
+    "data": "30/12/2026"
+  },
+  {
+    "jur": "federal",
+    "titulo": "Comunicado Conjunto RFB/CGIBS",
+    "resumo": "",
+    "fonte": "Notícias da Receita Federal",
+    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs",
+    "data": "30/12/2026"
+  },
+  {
+    "jur": "federal",
+    "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
+    "resumo": "",
+    "fonte": "Notícias da Receita Federal",
+    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+    "data": "30/12/2026"
+  },
+  {
+    "jur": "federal",
+    "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+    "resumo": "",
+    "fonte": "Notícias da Receita Federal",
+    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial",
+    "data": "30/12/2026"
+  },
+  {
+    "jur": "federal",
     "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
     "resumo": "",
     "fonte": "Notícias da Receita Federal",
